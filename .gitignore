@@ -1,0 +1,17 @@
+# В репозиторий идёт только основное: игра (index.html) и общие документы.
+# Старые версии, архивы и папки Codex остаются только на компьютере.
+/*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/index.html
+!/PRAVILA.md
+!/ZADACHI.md
+!/ZAPIS-GOLOSA.md
+!/DLYA-CHATGPT.md
+!/CLAUDE.md
+!/mehanika-vyzovy.md
+!/proverka/
+/proverka/*
+!/proverka/make_test.py
+!/proverka/selftest.js
